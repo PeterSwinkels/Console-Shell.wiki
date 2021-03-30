@@ -1,1 +1,3 @@
 Console Shell demonstrates how a GUI wrapper interface for console applications can be created. (The program cannot interact with another instance of itself.)
+
+Should the program close with an error or crash, any external console programs launched by it will remain open and can prevent the application from starting again because the output capture file could not be closed. These programs will have to be manually terminated via Task Manager or Taskkill.
